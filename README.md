@@ -4,6 +4,11 @@ This project was created with [Astro](https://astro.build) to preserve and digit
 
 The purpose is to digitize and make this material available for reference, preventing the loss of this visual record over time.
 
+## Status
+
+[![GitHub license](https://img.shields.io/badge/license-GPL--3.0-blue)](https://raw.githubusercontent.com/rolodoom/losquimbayas/master/LICENSE)
+[![Netlify Status](https://api.netlify.com/api/v1/badges/4678dea5-da5b-458d-9f64-5d815a46117f/deploy-status)](https://app.netlify.com/projects/losquimbayas/deploys)
+
 ## Preview
 
 [![Los Quimbayas](src/images/screenshot.webp)](https://losquimbayas.netlify.app)
