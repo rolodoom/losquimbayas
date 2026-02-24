@@ -10,6 +10,14 @@ The purpose is to digitize and make this material available for reference, preve
 
 **[View Live Preview](https://losquimbayas.netlify.app)**
 
+## Tech Stack
+
+- **[Astro](https://astro.build/)** - Static site builder and main framework
+- **[Tailwind CSS](https://tailwindcss.com/)** - Styling and UI
+- **[Fancyapps UI](https://fancyapps.com/)** - Image gallery and lightbox
+- **[AOS](https://michalsnik.github.io/aos/)** - Scroll animations
+- **[Astro Icon](https://www.astroicon.dev/)** - Icon management
+
 ## Bugs and Issues
 
 Have a bug or an issue with this template? [Open a new issue](https://github.com/rolodoom/losquimbayas/issues) here on GitHub.
