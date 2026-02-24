@@ -1,0 +1,29 @@
+{
+  "name": "los-quimbayas",
+  "type": "module",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "preview:dev": "astro build --watch & astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fancyapps/ui": "^6.1.12",
+    "@tailwindcss/vite": "^4.2.1",
+    "aos": "^2.3.4",
+    "astro": "5.17.3",
+    "astro-icon": "^1.1.5",
+    "tailwindcss": "^4.2.1"
+  },
+  "devDependencies": {
+    "@iconify-json/fa7-brands": "^1.2.2",
+    "@iconify-json/fa7-regular": "^1.2.3",
+    "@iconify-json/fa7-solid": "^1.2.4",
+    "@tailwindcss/typography": "^0.5.19",
+    "prettier": "^3.8.1",
+    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-tailwindcss": "^0.7.2"
+  }
+}

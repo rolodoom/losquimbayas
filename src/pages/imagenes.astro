@@ -1,0 +1,44 @@
+---
+import Layout from "@/layouts/Layout.astro";
+
+import galleryData from "@/data/gallery.json";
+---
+
+<Layout title="Los Quimbayas" description="Cultura Quimbaya">
+  <main class="w-full p-6 pt-32 pb-24 md:py-24" data-aos="fade-in">
+    <section>
+      <h1 class="mb-12 text-center text-3xl" data-aos="fade-down">Imágenes</h1>
+      <div
+        class="flex w-full flex-wrap items-stretch justify-center gap-12 p-0"
+        data-aos="fade-up"
+      >
+        {
+          galleryData.map((item, index: number) => {
+            const label = item.description
+              ? item.description
+              : "Sin Descripción";
+            return (
+              <a
+                href={`/images/gallery/${item.image}`}
+                data-fancybox="imageGallery"
+                data-caption={`${index + 1} - ${label}`}
+                class="border-primary hover:border-secondary group flex w-64 flex-col overflow-hidden border transition-all duration-300 ease-in-out hover:-translate-y-1"
+              >
+                <div>
+                  <img
+                    src={`/images/gallery/thumbs/${item.image}`}
+                    alt={label}
+                    class="aspect-square w-full object-cover"
+                  />
+                </div>
+                <h3 class="bg-primary group-hover:bg-secondary flex grow items-center justify-center p-2 text-center text-black transition-colors duration-300 ease-in-out">
+                  {index + 1} - {label}
+                </h3>
+              </a>
+            );
+          })
+        }
+      </div>
+    </section>
+  </main>
+</Layout>

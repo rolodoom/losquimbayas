@@ -1,0 +1,32 @@
+---
+import { Icon } from "astro-icon/components";
+
+import Button from "@/components/Button.astro";
+
+// check if current path is in page routes
+const currentPath = Astro.url.pathname.replace(/\/$/, "");
+const pageRoutes = ["/quienes"];
+const isInPageRoutes = pageRoutes.includes(currentPath);
+
+// set classes
+const backDrop = isInPageRoutes ? "" : "backdrop-blur-md";
+const bgColor = isInPageRoutes ? "bg-black" : "bg-black/50";
+---
+
+<nav
+  class={`fixed top-0 left-0 z-40 flex w-full flex-col items-center justify-center gap-2 ${bgColor} p-2 shadow-md shadow-black/20 ${backDrop} md:flex-row`}
+  data-aos="fade-down"
+>
+  <div class="flex">
+    <a
+      href="/"
+      class="text-primary flex items-center gap-4 text-lg font-bold tracking-widest uppercase transition-colors duration-300 ease-in-out hover:text-white/90"
+    >
+      <Icon name="local:poporo" class="h-5 w-5" /> Los Quimbayas</a
+    >
+  </div>
+  <div class="mx-auto flex items-center justify-center gap-2 md:mr-0">
+    <Button href="/imagenes">Imágenes</Button>
+    <Button href="/quienes">¿Los Quimbayas?</Button>
+  </div>
+</nav>
