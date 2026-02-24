@@ -1,11 +1,17 @@
 ---
 import Button from "@/components/Button.astro";
 import Layout from "@/layouts/Layout.astro";
+import { Icon } from "astro-icon/components";
 ---
 
-<Layout title="404 - Page Not Found" description="Page Not Found">
+<Layout title="404 - Página no encontrada" description="Página no encontrada">
   <main class="flex h-screen flex-col items-center justify-center gap-6">
-    <h1 class="text-3xl">404 - Page Not Found</h1>
+    <Icon name="local:poporo" class="text-primary h-20 w-20" />
+    <h1 class="text-3xl">404 - Página no encontrada</h1>
+    <p class="text-lg">
+      Parece que esta página se perdió en el tiempo. Volvé al inicio para seguir
+      explorando.
+    </p>
 
     <Button href="/"
       ><span
